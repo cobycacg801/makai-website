@@ -265,7 +265,7 @@ p  { color: var(--white-3); line-height: 1.75; }
   border-color: rgba(0,212,255,0.18);
   background:
     linear-gradient(160deg, rgba(10,15,30,0.88) 0%, rgba(7,13,28,0.86) 100%),
-    url('../images/01_Terminal_Image.png') center/cover no-repeat;
+    url('../images/01_Terminal_Image.webp') center/cover no-repeat;
 }
 .card-terminal::before {
   background: linear-gradient(135deg, rgba(0,212,255,0.08) 0%, transparent 55%);
@@ -318,7 +318,7 @@ p  { color: var(--white-3); line-height: 1.75; }
   border-color: rgba(168,85,247,0.18);
   background:
     linear-gradient(160deg, rgba(13,10,30,0.88) 0%, rgba(9,7,20,0.86) 100%),
-    url('../images/02_MBI_Intelligence_Image.png') center/cover no-repeat;
+    url('../images/02_MBI_Intelligence_Image.webp') center/cover no-repeat;
 }
 .card-intelligence::before {
   background: radial-gradient(ellipse at 20% 20%, rgba(168,85,247,0.1) 0%, transparent 65%);
@@ -366,7 +366,7 @@ p  { color: var(--white-3); line-height: 1.75; }
   border-color: rgba(251,146,60,0.18);
   background:
     linear-gradient(160deg, rgba(21,13,4,0.88) 0%, rgba(15,9,3,0.86) 100%),
-    url('../images/03_Infrastructure_Image.png') center/cover no-repeat;
+    url('../images/03_Infrastructure_Image.webp') center/cover no-repeat;
 }
 .card-infrastructure::before {
   background: linear-gradient(135deg, rgba(251,146,60,0.08) 0%, transparent 55%);
@@ -423,7 +423,7 @@ p  { color: var(--white-3); line-height: 1.75; }
   border-color: rgba(16,185,129,0.18);
   background:
     linear-gradient(160deg, rgba(3,15,10,0.88) 0%, rgba(2,12,8,0.86) 100%),
-    url('../images/04_Software_Image.png') center/cover no-repeat;
+    url('../images/04_Software_Image.webp') center/cover no-repeat;
 }
 .card-software::before {
   background: linear-gradient(225deg, rgba(16,185,129,0.09) 0%, transparent 60%);
